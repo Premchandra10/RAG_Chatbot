@@ -1,3 +1,8 @@
+
+
+
+
+
 # Langchain: Framework 
 # Vector database: chromaDB
 # Huggingface
